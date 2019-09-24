@@ -1,1 +1,1 @@
-![NCA-PS Logo from SharePoint](https://vaww.oed.portal.va.gov/support/benefits_products/nca/NCAPS%20Picture%20Library/_w/NCA-PS%203in%20deep%20color%20logo_jpg.jpg)
+https://github.com/gabrielle-goggin/Repository-Sandbox/blob/master/.NCA-PS%20Display%20Board%20Logo%202.19.18.jpg
