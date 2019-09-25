@@ -1,4 +1,3 @@
 ![](https://github.com/gabrielle-goggin/Repository-Sandbox/blob/master/.NCA-PS%20Display%20Board%20Logo%202.19.18.jpg)
-<p>
-https://github.com/gabrielle-goggin/Repository-Sandbox/blob/master/NCA%20SQA%20Testing%203.25%20on%20300x184%20shadow.jpg
-<p>
+
+
