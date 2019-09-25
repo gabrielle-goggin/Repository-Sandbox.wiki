@@ -4,6 +4,6 @@
 
 ![](https://github.com/gabrielle-goggin/Repository-Sandbox/blob/master/NCA%20Strategic%20%26%20Operational%20Dashboards%203.25%20on%20300x184%20shadow.jpg)
 
-![](https://github.com/gabrielle-goggin/Repository-Sandbox/blob/master/NCA%20Special%20Projects%20icon.png)
+![](https://github.com/gabrielle-goggin/Repository-Sandbox/blob/master/NCA%20Default%203.25%20on%20300x184%20shadow.jpg)
 
 
